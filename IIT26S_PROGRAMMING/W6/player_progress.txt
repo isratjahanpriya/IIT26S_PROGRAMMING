@@ -1,0 +1,6 @@
+current_location;next_location;passphrase
+0;1;qvfpvcyvar
+1;2;yblnygl
+2;3;srnfg
+3;4;beqre
+4;5;raq
